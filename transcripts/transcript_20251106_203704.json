@@ -1,0 +1,9 @@
+{
+  "timestamp": "2025-11-06T20:37:04.828068",
+  "transcript_original": "మా పంట్ అంతా ఆగం మాగం మేవేద్ది మాకు మంచి పండా వాలే",
+  "transcript_english": "I am so tired of my work. I want to have a good festival.",
+  "detected_language": "te",
+  "language_name": "Telugu",
+  "confidence": 0.9747347235679626,
+  "model": "whisper-large-v3"
+}

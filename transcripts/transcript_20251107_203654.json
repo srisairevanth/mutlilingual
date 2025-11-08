@@ -1,0 +1,9 @@
+{
+  "timestamp": "2025-11-07T20:36:54.169940",
+  "transcript_original": "నా పంటముత్తమ్ ఆగమ్ ఆగమ్ హితుంది నినీ ఇమ్ జాలే నా టమాటా పంటన్ అష్టా పోయింది",
+  "transcript_english": "My tomato plant is getting rotten. What should I do?",
+  "detected_language": "te",
+  "language_name": "Telugu",
+  "confidence": 0.9769651889801025,
+  "model": "whisper-large-v3"
+}

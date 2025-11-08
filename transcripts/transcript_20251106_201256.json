@@ -1,0 +1,9 @@
+{
+  "timestamp": "2025-11-06T20:12:56.461181",
+  "transcript_original": "టమాటా పంటలు కొచ్చే వ్యాదిల్ చెప్పు",
+  "transcript_english": "Tell us about the diseases that come in tomato plantations. I don't know anything. There are a lot of diseases.",
+  "detected_language": "te",
+  "language_name": "Telugu",
+  "confidence": 0.913605809211731,
+  "model": "whisper-large-v3"
+}

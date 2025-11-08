@@ -1,0 +1,9 @@
+{
+  "timestamp": "2025-11-07T20:52:58.624129",
+  "transcript_original": "నా పంటా టమాటా పంటా ముత్తమ్ ఆగం ఆగం హేంది పుర్గుల్ దినేశ్నే అవేలాంటే పుర్గులో చెపా గలుగుతావా",
+  "transcript_english": "My Panta, Tomato Panta, all are Agam Agam and ate the seeds. Can you tell me what kind of seeds they are? Can you tell me what kind of seeds?",
+  "detected_language": "te",
+  "language_name": "Telugu",
+  "confidence": 0.9726323485374451,
+  "model": "whisper-large-v3"
+}

@@ -1,0 +1,9 @@
+{
+  "timestamp": "2025-11-06T21:14:55.615765",
+  "transcript_original": "नाक पोलाला पुरूल ची आकुले देशमेत।",
+  "transcript_english": "I have been in this country for a long time.",
+  "detected_language": "mr",
+  "language_name": "Marathi",
+  "confidence": 0.379964679479599,
+  "model": "whisper-large-v3"
+}

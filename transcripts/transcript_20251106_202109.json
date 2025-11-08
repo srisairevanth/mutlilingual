@@ -1,0 +1,9 @@
+{
+  "timestamp": "2025-11-06T20:21:09.332629",
+  "transcript_original": "వరి పంటక్కు వచ్చే పురూగులేంటో చెబ్పు",
+  "transcript_english": "Tell me what are the benefits of coming to Varipantak?",
+  "detected_language": "te",
+  "language_name": "Telugu",
+  "confidence": 0.6578810811042786,
+  "model": "whisper-large-v3"
+}

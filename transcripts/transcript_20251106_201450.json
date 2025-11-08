@@ -1,0 +1,9 @@
+{
+  "timestamp": "2025-11-06T20:14:50.366678",
+  "transcript_original": "వారి పంట్టలకు వచ్చే పురువులు చెప్పో",
+  "transcript_english": "I am very happy. Tell us about your future plans. I am very happy.",
+  "detected_language": "te",
+  "language_name": "Telugu",
+  "confidence": 0.9072622060775757,
+  "model": "whisper-large-v3"
+}

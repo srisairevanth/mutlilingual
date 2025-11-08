@@ -1,0 +1,9 @@
+{
+  "timestamp": "2025-11-07T20:22:01.700304",
+  "transcript_original": "I'll be back with more fun content.",
+  "transcript_english": "I'll be back with more fun content.",
+  "detected_language": "en",
+  "language_name": "English",
+  "confidence": 0.18581978976726532,
+  "model": "whisper-large-v3"
+}
